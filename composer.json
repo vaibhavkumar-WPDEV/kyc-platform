@@ -1,0 +1,19 @@
+{
+  "name": "kyc/platform-v2",
+  "description": "Enterprise KYC Platform with Payment Integration",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "stripe/stripe-php": "^10.0",
+    "phpmailer/phpmailer": "^6.8",
+    "ramsey/uuid": "^4.7"
+  },
+  "autoload": {
+    "psr-4": {
+      "KYC\\": "src/"
+    }
+  },
+  "config": {
+    "optimize-autoloader": true
+  }
+}
